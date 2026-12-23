@@ -1,0 +1,5 @@
+﻿OrderID;Customer;City;Postal;Amount;Status
+EU-01;José García;Madrid;02801;€1,250.00;Shipped
+EU-02;François Dupont;Paris;07501;€840.50;Pending
+EU-03;Lukas Müller;München;08033;€2,100.00;Delivered
+EU-04;Anna Meier;Zürich;08001;€490.00;Shipped

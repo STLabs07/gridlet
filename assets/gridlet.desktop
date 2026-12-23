@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Gridlet
+GenericName=Spreadsheet
+Comment=Fast, lightweight spreadsheet viewer and editor
+Exec=gridlet %F
+Icon=gridlet
+Terminal=false
+Type=Application
+Categories=Office;Spreadsheet;
+MimeType=text/csv;text/tab-separated-values;application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.ms-excel.sheet.macroEnabled.12;application/vnd.ms-excel;application/vnd.oasis.opendocument.spreadsheet;
+StartupWMClass=com.gridlet.app

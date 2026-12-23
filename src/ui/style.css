@@ -1,0 +1,887 @@
+/* Gridlet — Google Sheets-inspired light theme for GTK4 */
+
+window.gridlet-window {
+    background-color: #f9fbfd;
+    color: #1f1f1f;
+    font-family: "Liberation Sans", "Noto Sans", "DejaVu Sans", sans-serif;
+    font-size: 13px;
+}
+
+.top-header {
+    background-color: #f9fbfd;
+    padding: 5px 12px 1px 12px;
+}
+
+.doc-title-entry {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #1f1f1f;
+    min-height: 24px;
+    box-shadow: none;
+}
+
+.doc-title-entry:hover {
+    border-color: #c4c7c5;
+}
+
+.doc-title-entry:focus {
+    background-color: #ffffff;
+    border-color: #1a73e8;
+    box-shadow: inset 0 0 0 1px #1a73e8;
+}
+
+.dirty-dot {
+    color: #d97706;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 0 4px;
+}
+
+.format-badge {
+    background-color: #e8f0fe;
+    color: #1967d2;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 4px;
+    padding: 2px 6px;
+}
+
+/* Compact menu strip */
+.menu-strip {
+    padding: 0 0 2px 0;
+}
+
+.menu-btn,
+.menu-btn > button {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    border-radius: 4px;
+    padding: 2px 8px;
+    min-height: 22px;
+    font-size: 12.5px;
+    font-weight: 400;
+    color: #1f1f1f;
+}
+
+.menu-btn:hover,
+.menu-btn > button:hover {
+    background-color: #e8eaed;
+    background-image: none;
+}
+
+.menu-btn:checked,
+.menu-btn > button:checked {
+    background-color: #d3e3fd;
+    background-image: none;
+    color: #041e49;
+}
+
+/* Google Sheets rounded pill toolbar */
+.sheets-toolbar {
+    background-color: #edf2fa;
+    border-radius: 22px;
+    margin: 3px 12px 6px 12px;
+    padding: 3px 12px;
+    min-height: 38px;
+}
+
+.tb-icon-btn,
+button.tb-icon-btn,
+button.toggle.tb-icon-btn {
+    background-color: transparent;
+    background-image: none;
+    border: 1px solid transparent;
+    box-shadow: none;
+    border-radius: 5px;
+    padding: 0;
+    min-width: 28px;
+    min-height: 28px;
+    color: #444746;
+}
+
+.tb-icon-btn:hover,
+button.tb-icon-btn:hover,
+button.toggle.tb-icon-btn:hover {
+    background-color: #dce3ee;
+    background-image: none;
+}
+
+.tb-icon-btn:active,
+button.tb-icon-btn:active {
+    background-color: #cdd8ea;
+    background-image: none;
+}
+
+.tb-icon-btn:checked,
+.tb-icon-btn.active,
+button.toggle.tb-icon-btn:checked {
+    background-color: #d3e3fd;
+    background-image: none;
+    border-color: transparent;
+    color: #0b57d0;
+}
+
+.tb-icon-btn:disabled {
+    opacity: 0.35;
+}
+
+.tb-btn,
+button.tb-btn,
+button.toggle.tb-btn {
+    background-color: transparent;
+    background-image: none;
+    border: 1px solid transparent;
+    box-shadow: none;
+    border-radius: 5px;
+    padding: 2px 8px;
+    min-width: 28px;
+    min-height: 28px;
+    color: #444746;
+    font-size: 12.5px;
+    font-weight: 500;
+}
+
+.tb-btn:hover,
+button.tb-btn:hover,
+button.toggle.tb-btn:hover {
+    background-color: #dce3ee;
+    background-image: none;
+}
+
+.tb-btn:checked,
+.tb-btn.active,
+button.toggle.tb-btn:checked {
+    background-color: #d3e3fd;
+    background-image: none;
+    border-color: transparent;
+    color: #0b57d0;
+}
+
+.tb-btn.filter-active,
+button.toggle.tb-btn.filter-active:checked {
+    background-color: #ceead6;
+    background-image: none;
+    border-color: #a8dab5;
+    color: #137333;
+    font-weight: 600;
+}
+
+.tb-sep {
+    background-color: #c7cdd6;
+    min-width: 1px;
+    margin: 6px 5px;
+}
+
+/* Header pill action buttons (Save / Quick filter / Find) */
+.header-pill {
+    background-color: #edf2fa;
+    background-image: none;
+    border: 1px solid #d5dce6;
+    border-radius: 18px;
+    padding: 4px 13px;
+    min-height: 30px;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #1f1f1f;
+    box-shadow: none;
+}
+
+.header-pill:hover {
+    background-color: #dce5f4;
+    background-image: none;
+    border-color: #bac7db;
+}
+
+.header-pill-primary {
+    background-color: #c2e7ff;
+    background-image: none;
+    border: 1px solid #96cff7;
+    border-radius: 18px;
+    padding: 4px 14px;
+    min-height: 30px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #001d35;
+    box-shadow: none;
+}
+
+.header-pill-primary:hover {
+    background-color: #a8d9fb;
+    background-image: none;
+}
+
+.header-pill-green {
+    background-color: #e6f4ea;
+    background-image: none;
+    border: 1px solid #b3dfc0;
+    border-radius: 18px;
+    padding: 4px 13px;
+    min-height: 30px;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #137333;
+    box-shadow: none;
+}
+
+.header-pill-green:hover {
+    background-color: #ceead6;
+    background-image: none;
+}
+
+/* Font size editable combo box (Google Sheets − [10▾] +) */
+.font-size-entry {
+    background-color: #ffffff;
+    border: 1px solid #c7cdd6;
+    border-radius: 4px;
+    min-width: 34px;
+    min-height: 24px;
+    padding: 0 3px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #1f1f1f;
+    box-shadow: none;
+}
+
+.font-size-entry:focus {
+    border-color: #1a73e8;
+    box-shadow: inset 0 0 0 1px #1a73e8;
+}
+
+.font-size-arrow > button {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    padding: 0 2px;
+    min-width: 16px;
+    min-height: 24px;
+    color: #444746;
+}
+
+.font-size-arrow > button:hover {
+    background-color: #dce3ee;
+    border-radius: 4px;
+}
+
+/* Always-visible, crisp Google Sheets / Excel scrollbars (never fade out!) */
+scrollbar {
+    background-color: #f1f3f4;
+    opacity: 1;
+    transition: none;
+}
+
+scrollbar.vertical {
+    border-left: 1px solid #dadce0;
+    min-width: 14px;
+}
+
+scrollbar.horizontal {
+    border-top: 1px solid #dadce0;
+    min-height: 14px;
+}
+
+scrollbar trough {
+    background-color: #f1f3f4;
+    min-width: 14px;
+    min-height: 14px;
+}
+
+scrollbar slider {
+    background-color: #a8b0bc;
+    background-image: none;
+    border-radius: 7px;
+    border: 2px solid #f1f3f4;
+    min-width: 10px;
+    min-height: 10px;
+    margin: 0;
+    opacity: 1;
+    transition: background-color 80ms ease;
+}
+
+scrollbar.vertical slider {
+    min-height: 36px;
+}
+
+scrollbar.horizontal slider {
+    min-width: 36px;
+}
+
+scrollbar slider:hover {
+    background-color: #7a8494;
+}
+
+scrollbar slider:active {
+    background-color: #525b68;
+}
+
+/* Smart filter preset chips */
+.preset-chip,
+button.preset-chip,
+button.toggle.preset-chip {
+    background-color: #f1f3f4;
+    background-image: none;
+    border: 1px solid #dadce0;
+    border-radius: 12px;
+    padding: 2px 9px;
+    min-height: 22px;
+    font-size: 11px;
+    font-weight: 500;
+    color: #3c4043;
+    box-shadow: none;
+}
+
+.preset-chip:hover,
+button.preset-chip:hover {
+    background-color: #e2e7ec;
+}
+
+button.toggle.preset-chip:checked {
+    background-color: #d3e3fd;
+    border-color: #1a73e8;
+    color: #0b57d0;
+}
+
+/* In-window zero-jitter modal overlay (no X11 WM attach-modal animation!) */
+.modal-backdrop {
+    background-color: rgba(15, 23, 42, 0.30);
+}
+
+.modal-card {
+    background-color: #ffffff;
+    border: 1px solid #dadce0;
+    border-radius: 12px;
+    box-shadow: 0 12px 36px rgba(15, 23, 42, 0.24);
+    padding: 20px 22px 18px 22px;
+    min-width: 390px;
+}
+
+.modal-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f1f1f;
+}
+
+.danger-btn {
+    background-color: #fce8e6;
+    background-image: none;
+    color: #c5221f;
+    border: 1px solid #f5c2c0;
+    border-radius: 4px;
+    padding: 4px 14px;
+    font-weight: 600;
+    box-shadow: none;
+}
+
+.danger-btn:hover {
+    background-color: #fad2cf;
+}
+
+/* Prominent Reset Filter button in toolbar */
+.reset-filter-btn,
+button.reset-filter-btn {
+    background-color: #fce8e6;
+    background-image: none;
+    color: #c5221f;
+    border: 1px solid #f5c2c0;
+    border-radius: 14px;
+    padding: 2px 10px;
+    min-height: 26px;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: none;
+    margin-left: 3px;
+}
+
+.reset-filter-btn:hover,
+button.reset-filter-btn:hover {
+    background-color: #fad2cf;
+    border-color: #ee9995;
+}
+
+/* Centered Google / Spotlight-style Find Modal */
+window.gridlet-find-modal {
+    background-color: #ffffff;
+    color: #1f1f1f;
+}
+
+.google-search-bar {
+    background-color: #f8f9fa;
+    border: 2px solid #dadce0;
+    border-radius: 26px;
+    padding: 4px 12px;
+    min-height: 44px;
+}
+
+.google-search-bar:focus-within {
+    background-color: #ffffff;
+    border-color: #1a73e8;
+    box-shadow: 0 2px 12px rgba(26, 115, 232, 0.18);
+}
+
+.google-search-entry {
+    background: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    font-size: 16px;
+    color: #1f1f1f;
+    min-height: 32px;
+    padding: 2px 4px;
+}
+
+.google-search-entry:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.search-count-pill {
+    background-color: #e8f0fe;
+    color: #1967d2;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 12px;
+    padding: 3px 9px;
+}
+
+.google-results-scroll {
+    border: 1px solid #e0e2e5;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+.google-results-list {
+    background-color: #ffffff;
+}
+
+.google-results-list row {
+    padding: 0;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+.google-results-list row:selected {
+    background-color: #e8f0fe;
+}
+
+.google-results-list row:hover {
+    background-color: #f4f7fc;
+}
+
+.search-result-card {
+    padding: 8px 12px;
+}
+
+.sr-sheet-badge {
+    background-color: #f1f3f4;
+    color: #3c4043;
+    font-size: 10.5px;
+    font-weight: 600;
+    border-radius: 4px;
+    padding: 1px 6px;
+}
+
+.sr-ref-badge {
+    background-color: #e8f0fe;
+    color: #1967d2;
+    font-size: 10.5px;
+    font-weight: 700;
+    border-radius: 4px;
+    padding: 1px 6px;
+}
+
+.sr-snippet {
+    font-size: 13.5px;
+    color: #1f1f1f;
+}
+
+.sr-kind-exact {
+    background-color: #ceead6;
+    color: #137333;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 1px 7px;
+}
+
+.sr-kind-strong {
+    background-color: #d3e3fd;
+    color: #0b57d0;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 1px 7px;
+}
+
+.sr-kind-formula {
+    background-color: #f3e8fd;
+    color: #7627bb;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 1px 7px;
+}
+
+.sr-kind-fuzzy {
+    background-color: #fef7e0;
+    color: #b06000;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 1px 7px;
+}
+
+.sr-kind-normal {
+    background-color: #f1f3f4;
+    color: #5f6368;
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 1px 7px;
+}
+
+.stepper-btn {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    border-radius: 4px;
+    padding: 0;
+    min-width: 22px;
+    min-height: 26px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #444746;
+}
+
+.stepper-btn:hover {
+    background-color: #dce3ee;
+}
+
+.saved-badge {
+    color: #188038;
+    font-size: 11.5px;
+    font-weight: 500;
+    padding: 0 4px;
+}
+
+/* Compact menu buttons inside popover dropdowns */
+.tb-menu-btn > button {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    border-radius: 5px;
+    padding: 0 6px;
+    min-width: 28px;
+    min-height: 28px;
+    color: #444746;
+    font-size: 12.5px;
+    font-weight: 500;
+}
+
+.tb-menu-btn > button:hover {
+    background-color: #dce3ee;
+    background-image: none;
+}
+
+/* Formula bar */
+.formula-bar {
+    background-color: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 3px 8px;
+    min-height: 30px;
+}
+
+.name-box {
+    background-color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    min-width: 78px;
+    min-height: 22px;
+    padding: 1px 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #1f1f1f;
+    box-shadow: none;
+}
+
+.name-box:focus {
+    border-color: #1a73e8;
+}
+
+.fx-label {
+    color: #5f6368;
+    font-family: Georgia, "Liberation Serif", serif;
+    font-style: italic;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 0 8px 0 6px;
+}
+
+.formula-entry {
+    background-color: #ffffff;
+    border: none;
+    box-shadow: none;
+    min-height: 22px;
+    padding: 1px 4px;
+    font-size: 13px;
+    color: #1f1f1f;
+}
+
+.formula-entry:focus {
+    box-shadow: none;
+}
+
+/* Quick global filter strip (Ctrl+Shift+F) */
+.quick-filter-bar {
+    background-color: #e6f4ea;
+    border-bottom: 1px solid #a8dab5;
+    padding: 4px 12px;
+}
+
+.quick-filter-entry {
+    background-color: #ffffff;
+    border: 1px solid #81c995;
+    border-radius: 4px;
+    min-height: 24px;
+    padding: 1px 8px;
+    font-size: 12.5px;
+    box-shadow: none;
+}
+
+.quick-filter-entry:focus {
+    border-color: #188038;
+    box-shadow: 0 0 0 1px #188038;
+}
+
+/* Inline floating cell editor */
+.inline-cell-editor {
+    background-color: #ffffff;
+    color: #1f1f1f;
+    border: 2px solid #1a73e8;
+    border-radius: 0;
+    padding: 0 4px;
+    margin: 0;
+    min-height: 0;
+    min-width: 0;
+    box-shadow: 0 2px 6px rgba(26, 115, 232, 0.25);
+    font-size: 13px;
+}
+
+/* Floating Google Sheets Find Bar (Ctrl+F) */
+.find-bar-card {
+    background-color: #ffffff;
+    border: 1px solid #dadce0;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(60, 64, 67, 0.22);
+    padding: 6px 8px;
+    margin: 10px 18px 0 0;
+}
+
+.find-entry {
+    background-color: #ffffff;
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    min-height: 28px;
+    min-width: 210px;
+    padding: 2px 8px;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.find-entry:focus {
+    border-color: #1a73e8;
+    box-shadow: inset 0 0 0 1px #1a73e8;
+}
+
+.find-entry.no-match {
+    border-color: #d93025;
+    background-color: #fce8e6;
+}
+
+.find-count {
+    color: #5f6368;
+    font-size: 12px;
+    padding: 0 6px;
+    min-width: 56px;
+}
+
+.find-count.no-match {
+    color: #d93025;
+    font-weight: 600;
+}
+
+.find-toggle {
+    background: transparent;
+    border: 1px solid transparent;
+    box-shadow: none;
+    border-radius: 4px;
+    min-width: 26px;
+    min-height: 26px;
+    padding: 0 5px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #5f6368;
+}
+
+.find-toggle:hover {
+    background-color: #f1f3f4;
+}
+
+.find-toggle:checked {
+    background-color: #d3e3fd;
+    border-color: #1a73e8;
+    color: #0b57d0;
+}
+
+/* Column filter popover */
+.filter-popover-box {
+    padding: 10px;
+    min-width: 270px;
+}
+
+.filter-section-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #444746;
+}
+
+.filter-link-btn {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0 4px;
+    min-height: 20px;
+    font-size: 11.5px;
+    color: #1a73e8;
+}
+
+.filter-link-btn:hover {
+    text-decoration: underline;
+}
+
+.filter-values-scroll {
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.filter-value-count {
+    color: #80868b;
+    font-size: 11px;
+}
+
+.primary-btn {
+    background-color: #188038;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 16px;
+    font-weight: 600;
+}
+
+.primary-btn:hover {
+    background-color: #137333;
+}
+
+.blue-btn {
+    background-color: #1a73e8;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 14px;
+    font-weight: 600;
+}
+
+.blue-btn:hover {
+    background-color: #1557b0;
+}
+
+/* Bottom Sheet Tabs + Quick Stats bar */
+.bottom-bar {
+    background-color: #f9fbfd;
+    border-top: 1px solid #dadce0;
+    padding: 0 10px;
+    min-height: 34px;
+}
+
+.sheet-tab-btn {
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 4px 14px;
+    min-height: 32px;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #444746;
+}
+
+.sheet-tab-btn:hover {
+    background-color: #e8eaed;
+}
+
+.sheet-tab-btn.active-tab {
+    background-color: #e1e9f8;
+    color: #0b57d0;
+    font-weight: 700;
+    border-bottom-color: #1a73e8;
+}
+
+.status-chip {
+    background-color: #e6f4ea;
+    color: #137333;
+    border-radius: 12px;
+    padding: 2px 10px;
+    font-size: 11.5px;
+    font-weight: 600;
+}
+
+.stats-pill {
+    background-color: #e8f0fe;
+    color: #1967d2;
+    border-radius: 12px;
+    padding: 2px 10px;
+    font-size: 11.5px;
+    font-weight: 600;
+}
+
+.muted-label {
+    color: #5f6368;
+    font-size: 11.5px;
+}
+
+.error-label {
+    color: #d93025;
+    font-size: 11.5px;
+    font-weight: 500;
+}
+
+.info-banner {
+    background-color: #fef7e0;
+    border-bottom: 1px solid #fbbc04;
+    padding: 4px 12px;
+    color: #3c4043;
+}
+
+.result-row {
+    padding: 4px 8px;
+}
+
+.color-swatch {
+    border: 1px solid #dadce0;
+    border-radius: 3px;
+    min-width: 22px;
+    min-height: 22px;
+    padding: 0;
+}
+
+.color-swatch:hover {
+    border-color: #1a73e8;
+}

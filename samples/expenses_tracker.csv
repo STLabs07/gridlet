@@ -1,0 +1,10 @@
+Date,Vendor,Category,Payment,Amount,Tax %,Reimbursable,Notes
+2026-11-01,CloudHost Inc.,Software,Card,$149.00,7%,TRUE,Monthly server bill
+2026-11-03,Bluebird Café,Meals,Cash,$18.50,0%,TRUE,Client coffee meeting
+2026-11-05,Metro Rail,Travel,Card,$42.00,0%,TRUE,Airport express
+2026-11-08,"Paper & Co, LLC",Supplies,Card,$87.25,7%,TRUE,"Includes ""archival"" folders, pens"
+2026-11-12,FastNet Fiber,Utilities,ACH,$79.99,7%,FALSE,Office internet
+2026-11-15,Delta Air,Travel,Card,$412.80,0%,TRUE,"Line 1
+Confirmation #DL8821"
+2026-11-19,,Misc,Cash,$12.00,0%,FALSE,
+2026-11-21,Acme Hardware,Supplies,Card,$235.40,7%,TRUE,Standing desk cable kit
